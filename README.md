@@ -4,7 +4,7 @@
 
 A complete Power BI report for a service company, developed as part of my role as a BI Developer at **MDC Stiakakis** and published on the company's website.
 
-**▶ View the live report:** [link]
+**▶ View the live report:** https://app.powerbi.com/view?r=eyJrIjoiYTc1M2E3YzktZTYzOC00YmM2LWFjNjgtMDA4MzNlNWY3NDQ4IiwidCI6ImUxOWZjZTZmLTNmMGMtNDc5OS1iYTg0LTRkMWFlYmNhOGE0MyIsImMiOjh9
 
 > The company and all figures are fictional. The report runs on synthetic data covering three years of operation (2025–2027). This repository is a presentation of the work. The source files belong to MDC Stiakakis and are not included.
 
